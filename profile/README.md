@@ -10,18 +10,12 @@
 <a href="https://wa.me/917838908606"><img src="https://img.shields.io/badge/WhatsApp-+91_78389_08606-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
 <a href="tel:+917838908606"><img src="https://img.shields.io/badge/Call-+91_78389_08606-6d28d9?style=for-the-badge&logo=phone&logoColor=white" alt="Call"></a>
 
-<a href="https://play.google.com/store/apps/details?id=in.chardham.chardhamtour"><img src="https://img.shields.io/badge/Android_App-Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play"></a>
-<a href="https://apps.apple.com/in/app/chardham-travel-booking-app/id6479743617"><img src="https://img.shields.io/badge/iPhone_App-App_Store-000000?style=for-the-badge&logo=appstore&logoColor=white" alt="Download on the App Store"></a>
-
 <a href="https://www.facebook.com/chardhamtourin"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"></a>
 <a href="https://www.instagram.com/chardham_yatra_portal/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
 <a href="https://www.youtube.com/@chardhamtour"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
 <a href="https://x.com/ChardhamTourin"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
 <a href="https://www.linkedin.com/company/char-dham-tour/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://github.com/login?return_to=%2Fchardham-tour"><img src="https://img.shields.io/github/followers/chardham-tour?label=Follow%20on%20GitHub&style=social&logo=github" alt="Follow on GitHub"></a>
-
-<a href="https://www.trustpilot.com/review/chardhamtour.in"><img src="https://img.shields.io/badge/Reviews_on-Trustpilot-00B67A?style=for-the-badge&logo=trustpilot&logoColor=white" alt="Chardham Tour reviews on Trustpilot"></a>
-<a href="https://www.tripadvisor.in/Attraction_Review-g297687-d18975360-Reviews-Chardham_Tour-Dehradun_Dehradun_District_Uttarakhand.html"><img src="https://img.shields.io/badge/Reviews_on-Tripadvisor-34E0A1?style=for-the-badge&logo=tripadvisor&logoColor=black" alt="Chardham Tour reviews on Tripadvisor"></a>
 
 </div>
 
@@ -38,7 +32,20 @@ Chardham Tour is a Dehradun-based travel company, founded by **Lakshmi Prasad** 
 - Adi Kailash, Kainchi Dham, Auli and Himalayan treks
 - Hotels on the Char Dham route and car rental with drivers
 
-✅ Registered with Uttarakhand Tourism · Reg. No. UTTR/DEHRADUN/08-2019/002797 · [Check on the Government list](https://registrationandtouristcare.uk.gov.in/tour_operators_list.php?search=9911226690&district_id=)
+## Trusted & reviewed
+
+| | |
+|---|---|
+| ⭐ Google reviews | ★★★★★ 4.8/5 rating |
+| 🦉 TripAdvisor | [4.3/5 · Read our TripAdvisor reviews](https://www.tripadvisor.in/Attraction_Review-g297687-d18975360-Reviews-Chardham_Tour-Dehradun_Dehradun_District_Uttarakhand.html) |
+| 💬 Guest reviews | [Real yatri reviews and testimonials](https://www.chardhamtour.in/client-testimonials/) |
+| 🏆 Awards | [Awards & recognition](https://www.chardhamtour.in/awards/) |
+| 🏛️ Registered with | Uttarakhand Tourism · Reg. No. UTTR/DEHRADUN/08-2019/002797 · [Check on the Government list](https://registrationandtouristcare.uk.gov.in/tour_operators_list.php?search=9911226690&district_id=) |
+| 🤝 Member of | IATO · UPTA · UTTRA ABTO |
+
+<a href="https://www.tripadvisor.in/Attraction_Review-g297687-d18975360-Reviews-Chardham_Tour-Dehradun_Dehradun_District_Uttarakhand.html"><img src="https://img.shields.io/badge/TripAdvisor-4.3★_rating-34E0A1?style=for-the-badge&logo=tripadvisor&logoColor=white" alt="TripAdvisor 4.3 rating"></a>
+<a href="https://www.chardhamtour.in/client-testimonials/"><img src="https://img.shields.io/badge/Google-4.8★_rating-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google 4.8 rating"></a>
+<a href="https://registrationandtouristcare.uk.gov.in/tour_operators_list.php?search=9911226690&district_id="><img src="https://img.shields.io/badge/Uttarakhand_Tourism-Registered-15803d?style=for-the-badge" alt="Registered with Uttarakhand Tourism"></a>
 
 ## Where we take you
 
