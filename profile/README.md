@@ -30,19 +30,16 @@
 <table>
 <tr>
 <td width="33%" valign="top" align="center">
-<a href="https://www.chardhamtour.in/packages/chardham-yatra-by-helicopter/"><img src="https://www.chardhamtour.in/assets/images/meta-thumb/chardham-yatra-by-helicopter-thumbnail.jpg" width="100%" alt="Char Dham Yatra by Helicopter"></a><br>
 <b><a href="https://www.chardhamtour.in/packages/chardham-yatra-by-helicopter/">Char Dham Yatra by Helicopter</a></b><br>
 <sub>6 Days / 5 Nights · from <b>₹2,30,000</b></sub><br>
 <a href="https://www.chardhamtour.in/packages/chardham-yatra-by-helicopter/"><img src="https://img.shields.io/badge/Pre--book_2027-₹0_today-16a34a?style=flat-square" alt="Pre-book 2027, pay ₹0 today"></a>
 </td>
 <td width="33%" valign="top" align="center">
-<a href="https://www.chardhamtour.in/packages/badrinath-kedarnath-yatra-by-helicopter/"><img src="https://www.chardhamtour.in/assets/images/home/badrinath-kedarnath-yatra-by-heli.jpg" width="100%" alt="Do Dham by Helicopter, Kedarnath and Badrinath"></a><br>
 <b><a href="https://www.chardhamtour.in/packages/badrinath-kedarnath-yatra-by-helicopter/">Do Dham by Helicopter<br><sub>Kedarnath + Badrinath</sub></a></b><br>
 <sub>Same day · from <b>₹1,30,000</b></sub><br>
 <a href="https://www.chardhamtour.in/packages/badrinath-kedarnath-yatra-by-helicopter/"><img src="https://img.shields.io/badge/Pre--book_2027-₹0_today-16a34a?style=flat-square" alt="Pre-book 2027, pay ₹0 today"></a>
 </td>
 <td width="33%" valign="top" align="center">
-<a href="https://www.chardhamtour.in/packages/kedarnath-yatra-by-helicopter/"><img src="https://www.chardhamtour.in/assets/images/meta-thumb/kedarnath-yatra-by-helicopter-thumbnail.jpg" width="100%" alt="Kedarnath by Helicopter"></a><br>
 <b><a href="https://www.chardhamtour.in/packages/kedarnath-yatra-by-helicopter/">Kedarnath by Helicopter</a></b><br>
 <sub>Same day · from <b>₹1,00,000</b></sub><br>
 <a href="https://www.chardhamtour.in/packages/kedarnath-yatra-by-helicopter/"><img src="https://img.shields.io/badge/Pre--book_2027-₹0_today-16a34a?style=flat-square" alt="Pre-book 2027, pay ₹0 today"></a>
@@ -55,19 +52,16 @@
 <table>
 <tr>
 <td width="33%" valign="top" align="center">
-<a href="https://www.chardhamtour.in/packages/chardham-yatra-from-haridwar/"><img src="https://www.chardhamtour.in/assets/images/meta-thumb/chardham-yatra-from-haridwar-thumbnail.jpg" width="100%" alt="Char Dham Yatra from Haridwar"></a><br>
 <b><a href="https://www.chardhamtour.in/packages/chardham-yatra-from-haridwar/">Char Dham Yatra from Haridwar</a></b><br>
 <sub>10 Days / 9 Nights · from <b>₹40,300</b></sub><br>
 <a href="https://www.chardhamtour.in/packages/chardham-yatra-from-haridwar/"><img src="https://img.shields.io/badge/Pre--book_2027-₹0_today-16a34a?style=flat-square" alt="Pre-book 2027, pay ₹0 today"></a>
 </td>
 <td width="33%" valign="top" align="center">
-<a href="https://www.chardhamtour.in/packages/chardham-yatra-from-delhi/"><img src="https://www.chardhamtour.in/assets/images/meta-thumb/chardham-yatra-from-delhi-thumbnail.jpg" width="100%" alt="Char Dham Yatra from Delhi"></a><br>
 <b><a href="https://www.chardhamtour.in/packages/chardham-yatra-from-delhi/">Char Dham Yatra from Delhi</a></b><br>
 <sub>11 Days / 10 Nights · from <b>₹43,900</b></sub><br>
 <a href="https://www.chardhamtour.in/packages/chardham-yatra-from-delhi/"><img src="https://img.shields.io/badge/Pre--book_2027-₹0_today-16a34a?style=flat-square" alt="Pre-book 2027, pay ₹0 today"></a>
 </td>
 <td width="33%" valign="top" align="center">
-<a href="https://www.chardhamtour.in/packages/badrinath-kedarnath-yatra-from-haridwar/"><img src="https://www.chardhamtour.in/assets/images/meta-thumb/badrinath-kedarnath-yatra-from-haridwar-thumbnail.jpg" width="100%" alt="Do Dham Yatra from Haridwar"></a><br>
 <b><a href="https://www.chardhamtour.in/packages/badrinath-kedarnath-yatra-from-haridwar/">Do Dham Yatra from Haridwar</a></b><br>
 <sub>6 Days / 5 Nights · from <b>₹15,400</b></sub><br>
 <a href="https://www.chardhamtour.in/packages/badrinath-kedarnath-yatra-from-haridwar/"><img src="https://img.shields.io/badge/Pre--book_2027-₹0_today-16a34a?style=flat-square" alt="Pre-book 2027, pay ₹0 today"></a>
@@ -80,19 +74,16 @@
 <table>
 <tr>
 <td width="33%" valign="top" align="center">
-<a href="https://www.chardhamtour.in/packages/4-days-haridwar-kumbh-mela-package/"><img src="https://www.chardhamtour.in/assets/images/meta-thumb/4-days-haridwar-kumbh-mela-package-thumbnail.jpg" width="100%" alt="4 Days Haridwar Kumbh Mela"></a><br>
 <b><a href="https://www.chardhamtour.in/packages/4-days-haridwar-kumbh-mela-package/">4 Days Haridwar Kumbh Mela</a></b><br>
 <sub>4 Days / 3 Nights · from <b>₹41,894</b></sub><br>
 <a href="https://www.chardhamtour.in/packages/4-days-haridwar-kumbh-mela-package/"><img src="https://img.shields.io/badge/Pre--book_2027-₹0_today-16a34a?style=flat-square" alt="Pre-book 2027, pay ₹0 today"></a>
 </td>
 <td width="33%" valign="top" align="center">
-<a href="https://www.chardhamtour.in/packages/2-days-haridwar-kumbh-mela-package/"><img src="https://www.chardhamtour.in/assets/images/meta-thumb/2-days-haridwar-kumbh-mela-package-thumbnail.jpg" width="100%" alt="2 Days Haridwar Kumbh Mela"></a><br>
 <b><a href="https://www.chardhamtour.in/packages/2-days-haridwar-kumbh-mela-package/">2 Days Haridwar Kumbh Mela</a></b><br>
 <sub>2 Days / 1 Night · from <b>₹33,515</b></sub><br>
 <a href="https://www.chardhamtour.in/packages/2-days-haridwar-kumbh-mela-package/"><img src="https://img.shields.io/badge/Pre--book_2027-₹0_today-16a34a?style=flat-square" alt="Pre-book 2027, pay ₹0 today"></a>
 </td>
 <td width="33%" valign="top" align="center">
-<a href="https://www.chardhamtour.in/packages/chardham-yatra-group-tour/"><img src="https://www.chardhamtour.in/assets/images/meta-thumb/chardham-yatra-group-tour-thumbnail.jpg" width="100%" alt="Char Dham Group Tour"></a><br>
 <b><a href="https://www.chardhamtour.in/packages/chardham-yatra-group-tour/">Char Dham Group Tour</a></b><br>
 <sub>11 Days / 10 Nights · from <b>₹43,900</b></sub><br>
 <a href="https://www.chardhamtour.in/packages/chardham-yatra-group-tour/"><img src="https://img.shields.io/badge/Pre--book_2027-₹0_today-16a34a?style=flat-square" alt="Pre-book 2027, pay ₹0 today"></a>
