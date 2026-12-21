@@ -27,69 +27,29 @@
 
 ## 🚁 Helicopter yatras · most booked
 
-<table>
-<tr>
-<td width="33%" valign="top" align="center">
-<b><a href="https://www.chardhamtour.in/packages/chardham-yatra-by-helicopter/">Char Dham Yatra by Helicopter</a></b><br>
-<sub>6 Days / 5 Nights · from <b>₹2,30,000</b></sub><br>
-<a href="https://www.chardhamtour.in/packages/chardham-yatra-by-helicopter/"><img src="https://img.shields.io/badge/Pre--book_2027-₹0_today-16a34a?style=flat-square" alt="Pre-book 2027, pay ₹0 today"></a>
-</td>
-<td width="33%" valign="top" align="center">
-<b><a href="https://www.chardhamtour.in/packages/badrinath-kedarnath-yatra-by-helicopter/">Do Dham by Helicopter<br><sub>Kedarnath + Badrinath</sub></a></b><br>
-<sub>Same day · from <b>₹1,30,000</b></sub><br>
-<a href="https://www.chardhamtour.in/packages/badrinath-kedarnath-yatra-by-helicopter/"><img src="https://img.shields.io/badge/Pre--book_2027-₹0_today-16a34a?style=flat-square" alt="Pre-book 2027, pay ₹0 today"></a>
-</td>
-<td width="33%" valign="top" align="center">
-<b><a href="https://www.chardhamtour.in/packages/kedarnath-yatra-by-helicopter/">Kedarnath by Helicopter</a></b><br>
-<sub>Same day · from <b>₹1,00,000</b></sub><br>
-<a href="https://www.chardhamtour.in/packages/kedarnath-yatra-by-helicopter/"><img src="https://img.shields.io/badge/Pre--book_2027-₹0_today-16a34a?style=flat-square" alt="Pre-book 2027, pay ₹0 today"></a>
-</td>
-</tr>
-</table>
+| Package | Duration | Starting price | 2027 |
+|---|:---:|:---:|:---:|
+| **[Char Dham Yatra by Helicopter](https://www.chardhamtour.in/packages/chardham-yatra-by-helicopter/)** | 6 Days / 5 Nights | ₹2,30,000 | [Pre-book →](https://www.chardhamtour.in/packages/chardham-yatra-by-helicopter/) |
+| **[Do Dham by Helicopter (Kedarnath + Badrinath)](https://www.chardhamtour.in/packages/badrinath-kedarnath-yatra-by-helicopter/)** | Same day | ₹1,30,000 | [Pre-book →](https://www.chardhamtour.in/packages/badrinath-kedarnath-yatra-by-helicopter/) |
+| **[Kedarnath Yatra by Helicopter](https://www.chardhamtour.in/packages/kedarnath-yatra-by-helicopter/)** | Same day | ₹1,00,000 | [Pre-book →](https://www.chardhamtour.in/packages/kedarnath-yatra-by-helicopter/) |
 
 ## 🛣️ Char Dham by road
 
-<table>
-<tr>
-<td width="33%" valign="top" align="center">
-<b><a href="https://www.chardhamtour.in/packages/chardham-yatra-from-haridwar/">Char Dham Yatra from Haridwar</a></b><br>
-<sub>10 Days / 9 Nights · from <b>₹40,300</b></sub><br>
-<a href="https://www.chardhamtour.in/packages/chardham-yatra-from-haridwar/"><img src="https://img.shields.io/badge/Pre--book_2027-₹0_today-16a34a?style=flat-square" alt="Pre-book 2027, pay ₹0 today"></a>
-</td>
-<td width="33%" valign="top" align="center">
-<b><a href="https://www.chardhamtour.in/packages/chardham-yatra-from-delhi/">Char Dham Yatra from Delhi</a></b><br>
-<sub>11 Days / 10 Nights · from <b>₹43,900</b></sub><br>
-<a href="https://www.chardhamtour.in/packages/chardham-yatra-from-delhi/"><img src="https://img.shields.io/badge/Pre--book_2027-₹0_today-16a34a?style=flat-square" alt="Pre-book 2027, pay ₹0 today"></a>
-</td>
-<td width="33%" valign="top" align="center">
-<b><a href="https://www.chardhamtour.in/packages/badrinath-kedarnath-yatra-from-haridwar/">Do Dham Yatra from Haridwar</a></b><br>
-<sub>6 Days / 5 Nights · from <b>₹15,400</b></sub><br>
-<a href="https://www.chardhamtour.in/packages/badrinath-kedarnath-yatra-from-haridwar/"><img src="https://img.shields.io/badge/Pre--book_2027-₹0_today-16a34a?style=flat-square" alt="Pre-book 2027, pay ₹0 today"></a>
-</td>
-</tr>
-</table>
+| Package | Duration | Starting price | 2027 |
+|---|:---:|:---:|:---:|
+| **[Char Dham Yatra from Haridwar](https://www.chardhamtour.in/packages/chardham-yatra-from-haridwar/)** | 10 Days / 9 Nights | ₹40,300 | [Pre-book →](https://www.chardhamtour.in/packages/chardham-yatra-from-haridwar/) |
+| **[Char Dham Yatra from Delhi](https://www.chardhamtour.in/packages/chardham-yatra-from-delhi/)** | 11 Days / 10 Nights | ₹43,900 | [Pre-book →](https://www.chardhamtour.in/packages/chardham-yatra-from-delhi/) |
+| **[Char Dham Group Tour](https://www.chardhamtour.in/packages/chardham-yatra-group-tour/)** | 11 Days / 10 Nights | ₹43,900 | [Pre-book →](https://www.chardhamtour.in/packages/chardham-yatra-group-tour/) |
+| **[Do Dham Yatra from Haridwar](https://www.chardhamtour.in/packages/badrinath-kedarnath-yatra-from-haridwar/)** | 6 Days / 5 Nights | ₹15,400 | [Pre-book →](https://www.chardhamtour.in/packages/badrinath-kedarnath-yatra-from-haridwar/) |
 
 ## 🕉️ Haridwar Kumbh Mela 2027
 
-<table>
-<tr>
-<td width="33%" valign="top" align="center">
-<b><a href="https://www.chardhamtour.in/packages/4-days-haridwar-kumbh-mela-package/">4 Days Haridwar Kumbh Mela</a></b><br>
-<sub>4 Days / 3 Nights · from <b>₹41,894</b></sub><br>
-<a href="https://www.chardhamtour.in/packages/4-days-haridwar-kumbh-mela-package/"><img src="https://img.shields.io/badge/Pre--book_2027-₹0_today-16a34a?style=flat-square" alt="Pre-book 2027, pay ₹0 today"></a>
-</td>
-<td width="33%" valign="top" align="center">
-<b><a href="https://www.chardhamtour.in/packages/2-days-haridwar-kumbh-mela-package/">2 Days Haridwar Kumbh Mela</a></b><br>
-<sub>2 Days / 1 Night · from <b>₹33,515</b></sub><br>
-<a href="https://www.chardhamtour.in/packages/2-days-haridwar-kumbh-mela-package/"><img src="https://img.shields.io/badge/Pre--book_2027-₹0_today-16a34a?style=flat-square" alt="Pre-book 2027, pay ₹0 today"></a>
-</td>
-<td width="33%" valign="top" align="center">
-<b><a href="https://www.chardhamtour.in/packages/chardham-yatra-group-tour/">Char Dham Group Tour</a></b><br>
-<sub>11 Days / 10 Nights · from <b>₹43,900</b></sub><br>
-<a href="https://www.chardhamtour.in/packages/chardham-yatra-group-tour/"><img src="https://img.shields.io/badge/Pre--book_2027-₹0_today-16a34a?style=flat-square" alt="Pre-book 2027, pay ₹0 today"></a>
-</td>
-</tr>
-</table>
+| Package | Duration | Starting price | 2027 |
+|---|:---:|:---:|:---:|
+| **[4 Days Haridwar Kumbh Mela](https://www.chardhamtour.in/packages/4-days-haridwar-kumbh-mela-package/)** | 4 Days / 3 Nights | ₹41,894 | [Pre-book →](https://www.chardhamtour.in/packages/4-days-haridwar-kumbh-mela-package/) |
+| **[2 Days Haridwar Kumbh Mela](https://www.chardhamtour.in/packages/2-days-haridwar-kumbh-mela-package/)** | 2 Days / 1 Night | ₹33,515 | [Pre-book →](https://www.chardhamtour.in/packages/2-days-haridwar-kumbh-mela-package/) |
+
+> 💡 Pre-book any package for 2027 and **pay ₹0 today**. Free cancellation until you pay.
 
 <p align="center"><a href="https://www.chardhamtour.in/packages/"><b>See all packages →</b></a></p>
 
