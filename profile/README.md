@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0c4a6e,55:0369a1,100:f59e0b&height=190&section=header&text=Chardham%20Tour&fontSize=50&fontColor=ffffff&fontAlign=40&fontAlignY=34&desc=Yamunotri%20%C2%B7%20Gangotri%20%C2%B7%20Kedarnath%20%C2%B7%20Badrinath&descAlign=40&descAlignY=56&descSize=17&rotate=-4" width="100%" alt="Chardham Tour banner">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0c4a6e,60:0369a1,100:f59e0b&height=150&section=header&text=Chardham%20Tour&fontSize=48&fontColor=ffffff&fontAlignY=42&desc=Yamunotri%20%C2%B7%20Gangotri%20%C2%B7%20Kedarnath%20%C2%B7%20Badrinath&descAlignY=72&descSize=17" width="100%" alt="Chardham Tour banner">
 
 <table align="center"><tr>
 <td><img src="https://github.com/chardham-tour.png" width="110" alt="Chardham Tour logo"></td>
@@ -21,7 +21,7 @@
 <a href="tel:+917838908606"><img src="https://img.shields.io/badge/📞_+91_78389_08606-0c4a6e?style=for-the-badge" alt="Call +91 78389 08606"></a>
 <a href="https://www.chardhamtour.in/"><img src="https://img.shields.io/badge/chardhamtour.in-f59e0b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
 
-<a href="https://www.facebook.com/chardhamtourin"><img src="https://img.shields.io/badge/-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" height="30"></a> <a href="https://www.instagram.com/chardham_yatra_portal/"><img src="https://img.shields.io/badge/-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" height="30"></a> <a href="https://www.youtube.com/@chardhamtour"><img src="https://img.shields.io/badge/-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" height="30"></a> <a href="https://x.com/ChardhamTourin"><img src="https://img.shields.io/badge/-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" height="30"></a> <a href="https://www.linkedin.com/company/char-dham-tour/"><img src="https://img.shields.io/badge/-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="30"></a>
+<a href="https://www.facebook.com/chardhamtourin"><img src="https://img.shields.io/badge/-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" height="30"></a> <a href="https://www.instagram.com/chardham_yatra_portal/"><img src="https://img.shields.io/badge/-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" height="30"></a> <a href="https://www.youtube.com/@chardhamtour"><img src="https://img.shields.io/badge/-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" height="30"></a> <a href="https://x.com/ChardhamTourin"><img src="https://img.shields.io/badge/-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" height="30"></a> <a href="https://www.linkedin.com/company/char-dham-tour/"><img src="https://img.shields.io/badge/in-0A66C2?style=for-the-badge" alt="LinkedIn" height="30"></a>
 
 </div>
 
@@ -109,4 +109,4 @@ Our **mobile app** is on [Android (Google Play)](https://play.google.com/store/a
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:f59e0b,45:0369a1,100:0c4a6e&height=90&section=footer&rotate=4" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:f59e0b,40:0369a1,100:0c4a6e&height=40&section=footer" width="100%" alt="">
