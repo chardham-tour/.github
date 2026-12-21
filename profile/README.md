@@ -36,7 +36,7 @@
 <a href="https://www.chardhamtour.in/packages/chardham-yatra-by-helicopter/"><img src="https://img.shields.io/badge/Pre--book_2027-₹0_today-16a34a?style=flat-square" alt="Pre-book 2027, pay ₹0 today"></a>
 </td>
 <td width="33%" valign="top" align="center">
-<a href="https://www.chardhamtour.in/packages/badrinath-kedarnath-yatra-by-helicopter/"><img src="https://www.chardhamtour.in/assets/images/meta-thumb/badrinath-kedarnath-yatra-by-helicopter-thumbnail.jpg" width="100%" alt="Do Dham by Helicopter, Kedarnath and Badrinath"></a><br>
+<a href="https://www.chardhamtour.in/packages/badrinath-kedarnath-yatra-by-helicopter/"><img src="https://www.chardhamtour.in/assets/images/home/badrinath-kedarnath-yatra-by-heli.jpg" width="100%" alt="Do Dham by Helicopter, Kedarnath and Badrinath"></a><br>
 <b><a href="https://www.chardhamtour.in/packages/badrinath-kedarnath-yatra-by-helicopter/">Do Dham by Helicopter<br><sub>Kedarnath + Badrinath</sub></a></b><br>
 <sub>Same day · from <b>₹1,30,000</b></sub><br>
 <a href="https://www.chardhamtour.in/packages/badrinath-kedarnath-yatra-by-helicopter/"><img src="https://img.shields.io/badge/Pre--book_2027-₹0_today-16a34a?style=flat-square" alt="Pre-book 2027, pay ₹0 today"></a>
