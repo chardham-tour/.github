@@ -20,6 +20,9 @@
 <a href="https://www.linkedin.com/company/char-dham-tour/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://github.com/login?return_to=%2Fchardham-tour"><img src="https://img.shields.io/github/followers/chardham-tour?label=Follow%20on%20GitHub&style=social&logo=github" alt="Follow on GitHub"></a>
 
+<a href="https://www.trustpilot.com/review/chardhamtour.in"><img src="https://img.shields.io/badge/Reviews_on-Trustpilot-00B67A?style=for-the-badge&logo=trustpilot&logoColor=white" alt="Chardham Tour reviews on Trustpilot"></a>
+<a href="https://www.tripadvisor.in/Attraction_Review-g297687-d18975360-Reviews-Chardham_Tour-Dehradun_Dehradun_District_Uttarakhand.html"><img src="https://img.shields.io/badge/Reviews_on-Tripadvisor-34E0A1?style=for-the-badge&logo=tripadvisor&logoColor=black" alt="Chardham Tour reviews on Tripadvisor"></a>
+
 </div>
 
 ---
