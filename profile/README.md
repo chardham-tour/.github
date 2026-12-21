@@ -1,27 +1,33 @@
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0c4a6e,55:0369a1,100:f59e0b&height=190&section=header&text=Chardham%20Tour&fontSize=50&fontColor=ffffff&fontAlign=40&fontAlignY=34&desc=Yamunotri%20%C2%B7%20Gangotri%20%C2%B7%20Kedarnath%20%C2%B7%20Badrinath&descAlign=40&descAlignY=56&descSize=17&rotate=-4" width="100%" alt="Chardham Tour banner">
+
+<table align="center"><tr>
+<td><img src="https://github.com/chardham-tour.png" width="110" alt="Chardham Tour logo"></td>
+<td>
+<h2>Chardham Tour</h2>
+<b>Char Dham Yatra and Uttarakhand tours from Dehradun</b><br>
+<sub>Run by a local team since 2010 · Founded by Lakshmi Prasad</sub>
+</td>
+</tr></table>
+
+<p align="center">
+  <a href="https://www.chardhamtour.in/"><img src="https://readme-typing-svg.demolab.com?font=Mukta&weight=700&size=22&duration=2600&pause=1000&color=0369A1&center=true&vCenter=true&width=640&lines=%F0%9F%9A%81+Char+Dham+by+helicopter+in+6+days;%F0%9F%8F%94%EF%B8%8F+Kedarnath+%26+Badrinath+yatra;%F0%9F%99%8F+Do+Dham+and+Teen+Dham+trips;%F0%9F%95%89%EF%B8%8F+Haridwar+Kumbh+Mela+2027;%F0%9F%9A%97+Pickup+from+Haridwar%2C+Dehradun%2C+Delhi" alt="Char Dham by helicopter, Kedarnath, Badrinath, Kumbh 2027"></a>
+</p>
+
 <div align="center">
 
-<img src="https://github.com/chardham-tour.png" width="150" alt="Chardham Tour logo">
+**★ 4.8 Google** &nbsp;│&nbsp; **4.3 TripAdvisor** &nbsp;│&nbsp; **Uttarakhand Tourism registered** &nbsp;│&nbsp; **IATO member**
 
-<h1>Chardham Tour</h1>
+<a href="https://wa.me/917838908606"><img src="https://img.shields.io/badge/Plan_my_yatra-WhatsApp-128C7E?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Plan my yatra on WhatsApp"></a>
+<a href="tel:+917838908606"><img src="https://img.shields.io/badge/📞_+91_78389_08606-0c4a6e?style=for-the-badge" alt="Call +91 78389 08606"></a>
+<a href="https://www.chardhamtour.in/"><img src="https://img.shields.io/badge/chardhamtour.in-f59e0b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
 
-**Char Dham Yatra and Uttarakhand tour operator from Dehradun · Since 2010**
-
-<a href="https://www.chardhamtour.in/"><img src="https://img.shields.io/badge/Website-chardhamtour.in-15803d?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-<a href="https://wa.me/917838908606"><img src="https://img.shields.io/badge/WhatsApp-+91_78389_08606-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
-<a href="tel:+917838908606"><img src="https://img.shields.io/badge/Call-+91_78389_08606-6d28d9?style=for-the-badge&logo=phone&logoColor=white" alt="Call"></a>
-
-<a href="https://www.facebook.com/chardhamtourin"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"></a>
-<a href="https://www.instagram.com/chardham_yatra_portal/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
-<a href="https://www.youtube.com/@chardhamtour"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
-<a href="https://x.com/ChardhamTourin"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
-<a href="https://www.linkedin.com/company/char-dham-tour/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://github.com/login?return_to=%2Fchardham-tour"><img src="https://img.shields.io/github/followers/chardham-tour?label=Follow%20on%20GitHub&style=social&logo=github" alt="Follow on GitHub"></a>
+<a href="https://www.facebook.com/chardhamtourin"><img src="https://img.shields.io/badge/-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" height="30"></a> <a href="https://www.instagram.com/chardham_yatra_portal/"><img src="https://img.shields.io/badge/-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" height="30"></a> <a href="https://www.youtube.com/@chardhamtour"><img src="https://img.shields.io/badge/-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" height="30"></a> <a href="https://x.com/ChardhamTourin"><img src="https://img.shields.io/badge/-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" height="30"></a> <a href="https://www.linkedin.com/company/char-dham-tour/"><img src="https://img.shields.io/badge/-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="30"></a>
 
 </div>
 
 ---
 
-## About us
+## 🕉️ About us
 
 Chardham Tour is a Dehradun-based travel company, founded by **Lakshmi Prasad** in **2010**. We plan and run pilgrimage and holiday trips across Uttarakhand.
 
@@ -32,7 +38,13 @@ Chardham Tour is a Dehradun-based travel company, founded by **Lakshmi Prasad** 
 - Adi Kailash, Kainchi Dham, Auli and Himalayan treks
 - Hotels on the Char Dham route and car rental with drivers
 
-## Trusted & reviewed
+## 🏔️ Why yatris choose us
+
+| 🚁 Helicopter yatra experts | 🏨 Everything planned | 📍 Local Dehradun team |
+|:---:|:---:|:---:|
+| Char Dham, Kedarnath, Badrinath and Do Dham by heli | Hotels, cars, darshan and route on one plan | Working on the Char Dham route since 2010 |
+
+## ✅ Trusted & reviewed
 
 | | |
 |---|---|
@@ -47,7 +59,7 @@ Chardham Tour is a Dehradun-based travel company, founded by **Lakshmi Prasad** 
 <a href="https://www.chardhamtour.in/client-testimonials/"><img src="https://img.shields.io/badge/Google-4.8★_rating-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google 4.8 rating"></a>
 <a href="https://registrationandtouristcare.uk.gov.in/tour_operators_list.php?search=9911226690&district_id="><img src="https://img.shields.io/badge/Uttarakhand_Tourism-Registered-15803d?style=for-the-badge" alt="Registered with Uttarakhand Tourism"></a>
 
-## Where we take you
+## 🗺️ Where we take you
 
 ### 🚁 Helicopter yatras (most booked)
 
@@ -72,13 +84,13 @@ Chardham Tour is a Dehradun-based travel company, founded by **Lakshmi Prasad** 
 
 **Also:** [Char Dham hotels](https://www.chardhamtour.in/hotels/char-dham-hotels/) · [Car rental](https://www.chardhamtour.in/car-rental/) · [Destination guides](https://www.chardhamtour.in/tourism/) · [Travel blog](https://www.chardhamtour.in/blog/)
 
-## What we build
+## 🛠️ What we build
 
 [chardhamtour.in](https://www.chardhamtour.in/) is our own booking website: tour packages with day-wise itineraries and prices, hotels, car rental, enquiry and booking, a 170+ article travel blog, and an [llms.txt](https://www.chardhamtour.in/llms.txt) file so AI assistants can read our official information.
 
 Our **mobile app** is on [Android (Google Play)](https://play.google.com/store/apps/details?id=in.chardham.chardhamtour) and [iPhone (App Store)](https://apps.apple.com/in/app/chardham-travel-booking-app/id6479743617), for browsing tours and booking from the phone.
 
-## Talk to us
+## ☎️ Talk to us
 
 | | |
 |---|---|
@@ -96,3 +108,5 @@ Our **mobile app** is on [Android (Google Play)](https://play.google.com/store/a
 [About](https://www.chardhamtour.in/about-us/) · [How to book](https://www.chardhamtour.in/how-to-book/) · [Privacy policy](https://www.chardhamtour.in/privacy-policy/) · [Terms](https://www.chardhamtour.in/terms-and-conditions/) · [Refund policy](https://www.chardhamtour.in/refund-cancellation-policy/)
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:f59e0b,45:0369a1,100:0c4a6e&height=90&section=footer&rotate=4" width="100%" alt="">
