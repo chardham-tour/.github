@@ -25,8 +25,8 @@
 
 Chardham Tour is a Dehradun-based travel company, founded by **Lakshmi Prasad** in **2010**. We plan and run pilgrimage and holiday trips across Uttarakhand.
 
+- Helicopter yatras: Char Dham (6 days), Kedarnath, Badrinath and Do Dham
 - Char Dham Yatra by road from Haridwar, Delhi and other cities
-- Helicopter yatras to Kedarnath, Badrinath and the full Char Dham circuit
 - Do Dham, Teen Dham and single-dham trips
 - Haridwar Kumbh Mela 2027 packages
 - Adi Kailash, Kainchi Dham, Auli and Himalayan treks
@@ -36,14 +36,26 @@ Chardham Tour is a Dehradun-based travel company, founded by **Lakshmi Prasad** 
 
 ## Where we take you
 
-| Pilgrimage | Helicopter | Uttarakhand & treks |
-|---|---|---|
-| [Char Dham Yatra packages](https://www.chardhamtour.in/packages/chardham-yatra-packages/) | [All helicopter packages](https://www.chardhamtour.in/packages/chardham-helicopter-packages/) | [Kainchi Dham tour](https://www.chardhamtour.in/packages/kainchi-dham-tour-package/) |
-| [Char Dham from Haridwar](https://www.chardhamtour.in/packages/chardham-yatra-from-haridwar/) | [Char Dham by helicopter](https://www.chardhamtour.in/packages/chardham-yatra-by-helicopter/) | [Haridwar Rishikesh tour](https://www.chardhamtour.in/packages/haridwar-rishikesh-tour/) |
-| [Char Dham from Delhi](https://www.chardhamtour.in/packages/chardham-yatra-from-delhi/) | [Kedarnath by helicopter](https://www.chardhamtour.in/packages/kedarnath-yatra-by-helicopter/) | [Auli with Joshimath](https://www.chardhamtour.in/packages/auli-tour-with-joshimath/) |
-| [Do Dham Yatra](https://www.chardhamtour.in/packages/do-dham-tour-packages/) | [Badrinath Kedarnath by helicopter](https://www.chardhamtour.in/packages/badrinath-kedarnath-yatra-by-helicopter/) | [Adi Kailash & Om Parvat](https://www.chardhamtour.in/packages/adi-kailash-om-parvat-yatra-from-delhi/) |
-| [Haridwar Kumbh Mela 2027 (4 days)](https://www.chardhamtour.in/packages/4-days-haridwar-kumbh-mela-package/) | | [Gangotri Gaumukh trek](https://www.chardhamtour.in/packages/gangotri-gaumukh-trek/) |
-| [Haridwar Kumbh Mela 2027 (2 days)](https://www.chardhamtour.in/packages/2-days-haridwar-kumbh-mela-package/) | | [Satopanth Swargarohini trek](https://www.chardhamtour.in/packages/satopanth-swargarohini-trek/) |
+### 🚁 Helicopter yatras (most booked)
+
+| Package | Duration |
+|---|---|
+| [Char Dham Yatra by helicopter](https://www.chardhamtour.in/packages/chardham-yatra-by-helicopter/) | 6 days / 5 nights |
+| [Kedarnath Yatra by helicopter](https://www.chardhamtour.in/packages/kedarnath-yatra-by-helicopter/) | Same day |
+| [Do Dham Yatra by helicopter (Kedarnath + Badrinath)](https://www.chardhamtour.in/packages/badrinath-kedarnath-yatra-by-helicopter/) | Same day |
+| [Badrinath Yatra by helicopter](https://www.chardhamtour.in/packages/badrinath-yatra-by-helicopter/) | Same day |
+| [All helicopter packages →](https://www.chardhamtour.in/packages/chardham-helicopter-packages/) | |
+
+### More trips
+
+| Pilgrimage by road | Uttarakhand & treks |
+|---|---|
+| [Char Dham Yatra packages](https://www.chardhamtour.in/packages/chardham-yatra-packages/) | [Kainchi Dham tour](https://www.chardhamtour.in/packages/kainchi-dham-tour-package/) |
+| [Char Dham from Haridwar](https://www.chardhamtour.in/packages/chardham-yatra-from-haridwar/) | [Haridwar Rishikesh tour](https://www.chardhamtour.in/packages/haridwar-rishikesh-tour/) |
+| [Char Dham from Delhi](https://www.chardhamtour.in/packages/chardham-yatra-from-delhi/) | [Auli with Joshimath](https://www.chardhamtour.in/packages/auli-tour-with-joshimath/) |
+| [Do Dham Yatra by road](https://www.chardhamtour.in/packages/do-dham-tour-packages/) | [Adi Kailash & Om Parvat](https://www.chardhamtour.in/packages/adi-kailash-om-parvat-yatra-from-delhi/) |
+| [Haridwar Kumbh Mela 2027 (4 days)](https://www.chardhamtour.in/packages/4-days-haridwar-kumbh-mela-package/) | [Gangotri Gaumukh trek](https://www.chardhamtour.in/packages/gangotri-gaumukh-trek/) |
+| [Haridwar Kumbh Mela 2027 (2 days)](https://www.chardhamtour.in/packages/2-days-haridwar-kumbh-mela-package/) | [Satopanth Swargarohini trek](https://www.chardhamtour.in/packages/satopanth-swargarohini-trek/) |
 
 **Also:** [Char Dham hotels](https://www.chardhamtour.in/hotels/char-dham-hotels/) · [Car rental](https://www.chardhamtour.in/car-rental/) · [Destination guides](https://www.chardhamtour.in/tourism/) · [Travel blog](https://www.chardhamtour.in/blog/)
 
