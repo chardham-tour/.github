@@ -1,48 +1,119 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0c4a6e,60:0369a1,100:f59e0b&height=150&section=header&text=Chardham%20Tour&fontSize=48&fontColor=ffffff&fontAlignY=42&desc=Yamunotri%20%C2%B7%20Gangotri%20%C2%B7%20Kedarnath%20%C2%B7%20Badrinath&descAlignY=72&descSize=17" width="100%" alt="Chardham Tour banner">
-
-<table align="center"><tr>
-<td><img src="https://github.com/chardham-tour.png" width="110" alt="Chardham Tour logo"></td>
-<td>
-<h2>Chardham Tour</h2>
-<b>Char Dham Yatra and Uttarakhand tours from Dehradun</b><br>
-<sub>Run by a local team since 2010 · Founded by Lakshmi Prasad</sub>
-</td>
-</tr></table>
-
-<p align="center">
-  <a href="https://www.chardhamtour.in/"><img src="https://readme-typing-svg.demolab.com?font=Mukta&weight=700&size=22&duration=2600&pause=1000&color=0369A1&center=true&vCenter=true&width=640&lines=%F0%9F%9A%81+Char+Dham+by+helicopter+in+6+days;%F0%9F%8F%94%EF%B8%8F+Kedarnath+%26+Badrinath+yatra;%F0%9F%99%8F+Do+Dham+and+Teen+Dham+trips;%F0%9F%95%89%EF%B8%8F+Haridwar+Kumbh+Mela+2027;%F0%9F%9A%97+Pickup+from+Haridwar%2C+Dehradun%2C+Delhi" alt="Char Dham by helicopter, Kedarnath, Badrinath, Kumbh 2027"></a>
-</p>
-
 <div align="center">
 
-**★ 4.8 Google** &nbsp;│&nbsp; **4.3 TripAdvisor** &nbsp;│&nbsp; **Uttarakhand Tourism registered** &nbsp;│&nbsp; **IATO member**
+<a href="https://www.chardhamtour.in/"><img src="https://github.com/chardham-tour.png" width="130" alt="Chardham Tour logo"></a>
 
-<a href="https://wa.me/917838908606"><img src="https://img.shields.io/badge/Plan_my_yatra-WhatsApp-128C7E?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Plan my yatra on WhatsApp"></a>
-<a href="tel:+917838908606"><img src="https://img.shields.io/badge/📞_+91_78389_08606-0c4a6e?style=for-the-badge" alt="Call +91 78389 08606"></a>
-<a href="https://www.chardhamtour.in/"><img src="https://img.shields.io/badge/chardhamtour.in-f59e0b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+# Chardham Tour
 
-<a href="https://www.facebook.com/chardhamtourin"><img src="https://img.shields.io/badge/-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" height="30"></a> <a href="https://www.instagram.com/chardham_yatra_portal/"><img src="https://img.shields.io/badge/-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" height="30"></a> <a href="https://www.youtube.com/@chardhamtour"><img src="https://img.shields.io/badge/-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" height="30"></a> <a href="https://x.com/ChardhamTourin"><img src="https://img.shields.io/badge/-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" height="30"></a> <a href="https://www.linkedin.com/company/char-dham-tour/"><img src="https://img.shields.io/badge/in-0A66C2?style=for-the-badge" alt="LinkedIn" height="30"></a>
+**Char Dham Yatra, helicopter yatras and Uttarakhand tours from Dehradun · Since 2010**
+
+⭐ 4.8 Google &nbsp;·&nbsp; 🦉 4.3 TripAdvisor &nbsp;·&nbsp; 🏛️ Uttarakhand Tourism registered &nbsp;·&nbsp; 🤝 IATO member
+
+<a href="https://www.chardhamtour.in/packages/chardham-yatra-by-helicopter/"><img src="https://img.shields.io/badge/🔔_Pre--book_Yatra_2027-Pay_₹0_today-16a34a?style=for-the-badge" alt="Pre-book Yatra 2027"></a>
+<a href="https://wa.me/917838908606"><img src="https://img.shields.io/badge/WhatsApp-+91_78389_08606-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
+<a href="https://www.chardhamtour.in/"><img src="https://img.shields.io/badge/Website-chardhamtour.in-0369a1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+
+<sub><a href="https://www.facebook.com/chardhamtourin">Facebook</a> · <a href="https://www.instagram.com/chardham_yatra_portal/">Instagram</a> · <a href="https://www.youtube.com/@chardhamtour">YouTube</a> · <a href="https://x.com/ChardhamTourin">X</a> · <a href="https://www.linkedin.com/company/char-dham-tour/">LinkedIn</a></sub>
 
 </div>
 
 ---
 
-## 🕉️ About us
+> [!IMPORTANT]
+> ### 🔔 Char Dham Yatra 2027 · Pre-booking open
+> Reserve your yatra now and **pay ₹0 today**. Pick any date; our team confirms hotels and cabs, and you pay before the trip. **Free cancellation until you pay.**
+> Char Dham is expected to open around **9 May 2027** (Akshaya Tritiya, tentative). Peak dates fill first.
+>
+> 👉 **[Pre-book on chardhamtour.in](https://www.chardhamtour.in/packages/chardham-yatra-by-helicopter/)** &nbsp;·&nbsp; 💬 **[Ask on WhatsApp](https://wa.me/917838908606)**
 
-Chardham Tour is a Dehradun-based travel company, founded by **Lakshmi Prasad** in **2010**. We plan and run pilgrimage and holiday trips across Uttarakhand.
+## 🚁 Helicopter yatras · most booked
 
-- Helicopter yatras: Char Dham (6 days), Kedarnath, Badrinath and Do Dham
-- Char Dham Yatra by road from Haridwar, Delhi and other cities
-- Do Dham, Teen Dham and single-dham trips
-- Haridwar Kumbh Mela 2027 packages
-- Adi Kailash, Kainchi Dham, Auli and Himalayan treks
-- Hotels on the Char Dham route and car rental with drivers
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+<a href="https://www.chardhamtour.in/packages/chardham-yatra-by-helicopter/"><img src="https://www.chardhamtour.in/assets/images/meta-thumb/chardham-yatra-by-helicopter-thumbnail.jpg" width="100%" alt="Char Dham Yatra by Helicopter"></a><br>
+<b><a href="https://www.chardhamtour.in/packages/chardham-yatra-by-helicopter/">Char Dham Yatra by Helicopter</a></b><br>
+<sub>6 Days / 5 Nights · from <b>₹2,30,000</b></sub><br>
+<a href="https://www.chardhamtour.in/packages/chardham-yatra-by-helicopter/"><img src="https://img.shields.io/badge/Pre--book_2027-₹0_today-16a34a?style=flat-square" alt="Pre-book 2027, pay ₹0 today"></a>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://www.chardhamtour.in/packages/badrinath-kedarnath-yatra-by-helicopter/"><img src="https://www.chardhamtour.in/assets/images/meta-thumb/badrinath-kedarnath-yatra-by-helicopter-thumbnail.jpg" width="100%" alt="Do Dham by Helicopter<br><sub>Kedarnath + Badrinath</sub>"></a><br>
+<b><a href="https://www.chardhamtour.in/packages/badrinath-kedarnath-yatra-by-helicopter/">Do Dham by Helicopter<br><sub>Kedarnath + Badrinath</sub></a></b><br>
+<sub>Same day · from <b>₹1,30,000</b></sub><br>
+<a href="https://www.chardhamtour.in/packages/badrinath-kedarnath-yatra-by-helicopter/"><img src="https://img.shields.io/badge/Pre--book_2027-₹0_today-16a34a?style=flat-square" alt="Pre-book 2027, pay ₹0 today"></a>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://www.chardhamtour.in/packages/kedarnath-yatra-by-helicopter/"><img src="https://www.chardhamtour.in/assets/images/meta-thumb/kedarnath-yatra-by-helicopter-thumbnail.jpg" width="100%" alt="Kedarnath by Helicopter"></a><br>
+<b><a href="https://www.chardhamtour.in/packages/kedarnath-yatra-by-helicopter/">Kedarnath by Helicopter</a></b><br>
+<sub>Same day · from <b>₹1,00,000</b></sub><br>
+<a href="https://www.chardhamtour.in/packages/kedarnath-yatra-by-helicopter/"><img src="https://img.shields.io/badge/Pre--book_2027-₹0_today-16a34a?style=flat-square" alt="Pre-book 2027, pay ₹0 today"></a>
+</td>
+</tr>
+</table>
 
-## 🏔️ Why yatris choose us
+## 🛣️ Char Dham by road
 
-| 🚁 Helicopter yatra experts | 🏨 Everything planned | 📍 Local Dehradun team |
-|:---:|:---:|:---:|
-| Char Dham, Kedarnath, Badrinath and Do Dham by heli | Hotels, cars, darshan and route on one plan | Working on the Char Dham route since 2010 |
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+<a href="https://www.chardhamtour.in/packages/chardham-yatra-from-haridwar/"><img src="https://www.chardhamtour.in/assets/images/meta-thumb/chardham-yatra-from-haridwar-thumbnail.jpg" width="100%" alt="Char Dham Yatra from Haridwar"></a><br>
+<b><a href="https://www.chardhamtour.in/packages/chardham-yatra-from-haridwar/">Char Dham Yatra from Haridwar</a></b><br>
+<sub>10 Days / 9 Nights · from <b>₹40,300</b></sub><br>
+<a href="https://www.chardhamtour.in/packages/chardham-yatra-from-haridwar/"><img src="https://img.shields.io/badge/Pre--book_2027-₹0_today-16a34a?style=flat-square" alt="Pre-book 2027, pay ₹0 today"></a>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://www.chardhamtour.in/packages/chardham-yatra-from-delhi/"><img src="https://www.chardhamtour.in/assets/images/meta-thumb/chardham-yatra-from-delhi-thumbnail.jpg" width="100%" alt="Char Dham Yatra from Delhi"></a><br>
+<b><a href="https://www.chardhamtour.in/packages/chardham-yatra-from-delhi/">Char Dham Yatra from Delhi</a></b><br>
+<sub>11 Days / 10 Nights · from <b>₹43,900</b></sub><br>
+<a href="https://www.chardhamtour.in/packages/chardham-yatra-from-delhi/"><img src="https://img.shields.io/badge/Pre--book_2027-₹0_today-16a34a?style=flat-square" alt="Pre-book 2027, pay ₹0 today"></a>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://www.chardhamtour.in/packages/badrinath-kedarnath-yatra-from-haridwar/"><img src="https://www.chardhamtour.in/assets/images/meta-thumb/badrinath-kedarnath-yatra-from-haridwar-thumbnail.jpg" width="100%" alt="Do Dham Yatra from Haridwar"></a><br>
+<b><a href="https://www.chardhamtour.in/packages/badrinath-kedarnath-yatra-from-haridwar/">Do Dham Yatra from Haridwar</a></b><br>
+<sub>6 Days / 5 Nights · from <b>₹15,400</b></sub><br>
+<a href="https://www.chardhamtour.in/packages/badrinath-kedarnath-yatra-from-haridwar/"><img src="https://img.shields.io/badge/Pre--book_2027-₹0_today-16a34a?style=flat-square" alt="Pre-book 2027, pay ₹0 today"></a>
+</td>
+</tr>
+</table>
+
+## 🕉️ Haridwar Kumbh Mela 2027
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+<a href="https://www.chardhamtour.in/packages/4-days-haridwar-kumbh-mela-package/"><img src="https://www.chardhamtour.in/assets/images/meta-thumb/4-days-haridwar-kumbh-mela-package-thumbnail.jpg" width="100%" alt="4 Days Haridwar Kumbh Mela"></a><br>
+<b><a href="https://www.chardhamtour.in/packages/4-days-haridwar-kumbh-mela-package/">4 Days Haridwar Kumbh Mela</a></b><br>
+<sub>4 Days / 3 Nights · from <b>₹41,894</b></sub><br>
+<a href="https://www.chardhamtour.in/packages/4-days-haridwar-kumbh-mela-package/"><img src="https://img.shields.io/badge/Pre--book_2027-₹0_today-16a34a?style=flat-square" alt="Pre-book 2027, pay ₹0 today"></a>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://www.chardhamtour.in/packages/2-days-haridwar-kumbh-mela-package/"><img src="https://www.chardhamtour.in/assets/images/meta-thumb/2-days-haridwar-kumbh-mela-package-thumbnail.jpg" width="100%" alt="2 Days Haridwar Kumbh Mela"></a><br>
+<b><a href="https://www.chardhamtour.in/packages/2-days-haridwar-kumbh-mela-package/">2 Days Haridwar Kumbh Mela</a></b><br>
+<sub>2 Days / 1 Night · from <b>₹33,515</b></sub><br>
+<a href="https://www.chardhamtour.in/packages/2-days-haridwar-kumbh-mela-package/"><img src="https://img.shields.io/badge/Pre--book_2027-₹0_today-16a34a?style=flat-square" alt="Pre-book 2027, pay ₹0 today"></a>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://www.chardhamtour.in/packages/chardham-yatra-group-tour/"><img src="https://www.chardhamtour.in/assets/images/meta-thumb/chardham-yatra-group-tour-thumbnail.jpg" width="100%" alt="Char Dham Group Tour"></a><br>
+<b><a href="https://www.chardhamtour.in/packages/chardham-yatra-group-tour/">Char Dham Group Tour</a></b><br>
+<sub>11 Days / 10 Nights · from <b>₹43,900</b></sub><br>
+<a href="https://www.chardhamtour.in/packages/chardham-yatra-group-tour/"><img src="https://img.shields.io/badge/Pre--book_2027-₹0_today-16a34a?style=flat-square" alt="Pre-book 2027, pay ₹0 today"></a>
+</td>
+</tr>
+</table>
+
+<p align="center"><a href="https://www.chardhamtour.in/packages/"><b>See all packages →</b></a></p>
+
+## 🧭 More Uttarakhand trips
+
+| Pilgrimage by road | Uttarakhand & treks |
+|---|---|
+| [Char Dham Yatra packages](https://www.chardhamtour.in/packages/chardham-yatra-packages/) | [Kainchi Dham tour](https://www.chardhamtour.in/packages/kainchi-dham-tour-package/) |
+| [Char Dham from Haridwar](https://www.chardhamtour.in/packages/chardham-yatra-from-haridwar/) | [Haridwar Rishikesh tour](https://www.chardhamtour.in/packages/haridwar-rishikesh-tour/) |
+| [Char Dham from Delhi](https://www.chardhamtour.in/packages/chardham-yatra-from-delhi/) | [Auli with Joshimath](https://www.chardhamtour.in/packages/auli-tour-with-joshimath/) |
+| [Do Dham Yatra by road](https://www.chardhamtour.in/packages/do-dham-tour-packages/) | [Adi Kailash & Om Parvat](https://www.chardhamtour.in/packages/adi-kailash-om-parvat-yatra-from-delhi/) |
+| [Haridwar Kumbh Mela 2027 (4 days)](https://www.chardhamtour.in/packages/4-days-haridwar-kumbh-mela-package/) | [Gangotri Gaumukh trek](https://www.chardhamtour.in/packages/gangotri-gaumukh-trek/) |
+| [Haridwar Kumbh Mela 2027 (2 days)](https://www.chardhamtour.in/packages/2-days-haridwar-kumbh-mela-package/) | [Satopanth Swargarohini trek](https://www.chardhamtour.in/packages/satopanth-swargarohini-trek/) |
+
+**Also:** [Char Dham hotels](https://www.chardhamtour.in/hotels/char-dham-hotels/) · [Car rental](https://www.chardhamtour.in/car-rental/) · [Destination guides](https://www.chardhamtour.in/tourism/) · [Travel blog](https://www.chardhamtour.in/blog/)
 
 ## ✅ Trusted & reviewed
 
@@ -59,30 +130,16 @@ Chardham Tour is a Dehradun-based travel company, founded by **Lakshmi Prasad** 
 <a href="https://www.chardhamtour.in/client-testimonials/"><img src="https://img.shields.io/badge/Google-4.8★_rating-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google 4.8 rating"></a>
 <a href="https://registrationandtouristcare.uk.gov.in/tour_operators_list.php?search=9911226690&district_id="><img src="https://img.shields.io/badge/Uttarakhand_Tourism-Registered-15803d?style=for-the-badge" alt="Registered with Uttarakhand Tourism"></a>
 
-## 🗺️ Where we take you
+## 🙏 About us
 
-### 🚁 Helicopter yatras (most booked)
+Chardham Tour is a Dehradun-based travel company, founded by **Lakshmi Prasad** in **2010**. We plan and run pilgrimage and holiday trips across Uttarakhand.
 
-| Package | Duration |
-|---|---|
-| [Char Dham Yatra by helicopter](https://www.chardhamtour.in/packages/chardham-yatra-by-helicopter/) | 6 days / 5 nights |
-| [Kedarnath Yatra by helicopter](https://www.chardhamtour.in/packages/kedarnath-yatra-by-helicopter/) | Same day |
-| [Do Dham Yatra by helicopter (Kedarnath + Badrinath)](https://www.chardhamtour.in/packages/badrinath-kedarnath-yatra-by-helicopter/) | Same day |
-| [Badrinath Yatra by helicopter](https://www.chardhamtour.in/packages/badrinath-yatra-by-helicopter/) | Same day |
-| [All helicopter packages →](https://www.chardhamtour.in/packages/chardham-helicopter-packages/) | |
-
-### More trips
-
-| Pilgrimage by road | Uttarakhand & treks |
-|---|---|
-| [Char Dham Yatra packages](https://www.chardhamtour.in/packages/chardham-yatra-packages/) | [Kainchi Dham tour](https://www.chardhamtour.in/packages/kainchi-dham-tour-package/) |
-| [Char Dham from Haridwar](https://www.chardhamtour.in/packages/chardham-yatra-from-haridwar/) | [Haridwar Rishikesh tour](https://www.chardhamtour.in/packages/haridwar-rishikesh-tour/) |
-| [Char Dham from Delhi](https://www.chardhamtour.in/packages/chardham-yatra-from-delhi/) | [Auli with Joshimath](https://www.chardhamtour.in/packages/auli-tour-with-joshimath/) |
-| [Do Dham Yatra by road](https://www.chardhamtour.in/packages/do-dham-tour-packages/) | [Adi Kailash & Om Parvat](https://www.chardhamtour.in/packages/adi-kailash-om-parvat-yatra-from-delhi/) |
-| [Haridwar Kumbh Mela 2027 (4 days)](https://www.chardhamtour.in/packages/4-days-haridwar-kumbh-mela-package/) | [Gangotri Gaumukh trek](https://www.chardhamtour.in/packages/gangotri-gaumukh-trek/) |
-| [Haridwar Kumbh Mela 2027 (2 days)](https://www.chardhamtour.in/packages/2-days-haridwar-kumbh-mela-package/) | [Satopanth Swargarohini trek](https://www.chardhamtour.in/packages/satopanth-swargarohini-trek/) |
-
-**Also:** [Char Dham hotels](https://www.chardhamtour.in/hotels/char-dham-hotels/) · [Car rental](https://www.chardhamtour.in/car-rental/) · [Destination guides](https://www.chardhamtour.in/tourism/) · [Travel blog](https://www.chardhamtour.in/blog/)
+- Helicopter yatras: Char Dham (6 days), Kedarnath, Badrinath and Do Dham
+- Char Dham Yatra by road from Haridwar, Delhi and other cities
+- Do Dham, Teen Dham and single-dham trips
+- Haridwar Kumbh Mela 2027 packages
+- Adi Kailash, Kainchi Dham, Auli and Himalayan treks
+- Hotels on the Char Dham route and car rental with drivers
 
 ## 🛠️ What we build
 
@@ -108,5 +165,3 @@ Our **mobile app** is on [Android (Google Play)](https://play.google.com/store/a
 [About](https://www.chardhamtour.in/about-us/) · [How to book](https://www.chardhamtour.in/how-to-book/) · [Privacy policy](https://www.chardhamtour.in/privacy-policy/) · [Terms](https://www.chardhamtour.in/terms-and-conditions/) · [Refund policy](https://www.chardhamtour.in/refund-cancellation-policy/)
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:f59e0b,40:0369a1,100:0c4a6e&height=40&section=footer" width="100%" alt="">
