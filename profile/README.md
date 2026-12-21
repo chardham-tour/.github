@@ -10,6 +10,9 @@
 <a href="https://wa.me/917838908606"><img src="https://img.shields.io/badge/WhatsApp-+91_78389_08606-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
 <a href="tel:+917838908606"><img src="https://img.shields.io/badge/Call-+91_78389_08606-6d28d9?style=for-the-badge&logo=phone&logoColor=white" alt="Call"></a>
 
+<a href="https://play.google.com/store/apps/details?id=in.chardham.chardhamtour"><img src="https://img.shields.io/badge/Android_App-Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play"></a>
+<a href="https://apps.apple.com/in/app/chardham-travel-booking-app/id6479743617"><img src="https://img.shields.io/badge/iPhone_App-App_Store-000000?style=for-the-badge&logo=appstore&logoColor=white" alt="Download on the App Store"></a>
+
 <a href="https://www.facebook.com/chardhamtourin"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"></a>
 <a href="https://www.instagram.com/chardham_yatra_portal/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
 <a href="https://www.youtube.com/@chardhamtour"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
@@ -62,6 +65,8 @@ Chardham Tour is a Dehradun-based travel company, founded by **Lakshmi Prasad** 
 ## What we build
 
 [chardhamtour.in](https://www.chardhamtour.in/) is our own booking website: tour packages with day-wise itineraries and prices, hotels, car rental, enquiry and booking, a 170+ article travel blog, and an [llms.txt](https://www.chardhamtour.in/llms.txt) file so AI assistants can read our official information.
+
+Our **mobile app** is on [Android (Google Play)](https://play.google.com/store/apps/details?id=in.chardham.chardhamtour) and [iPhone (App Store)](https://apps.apple.com/in/app/chardham-travel-booking-app/id6479743617), for browsing tours and booking from the phone.
 
 ## Talk to us
 
